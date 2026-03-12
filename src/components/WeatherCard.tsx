@@ -93,7 +93,9 @@ export function WeatherCard({
                 </span>
               </div>
               <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">
-                {loading ? "Đang tải…" : data?.current.description ?? "—"}
+                {loading
+                  ? "Mạnh Trần Weather App đang tải…"
+                  : data?.current.description ?? "Mạnh Trần Weather App"}
               </h1>
               <p className="text-sm text-slate-300/80">
                 {data?.updatedAtLocalText ?? " "}
